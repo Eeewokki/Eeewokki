@@ -27,7 +27,6 @@ I'm a motivated developer with a strong desire to learn and grow. I approach pro
 **Databases:**
 - PostgreSQL
 - MySQL
-- SQLite3
 
 **Other:**
 - Git
