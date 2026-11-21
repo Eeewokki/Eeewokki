@@ -43,10 +43,6 @@ I'm a motivated developer with a strong desire to learn and grow. I approach pro
 - Working in Windows, macOS and Linux environments
 - Project management: documentation, using GitHub issues & PRs, sprint planning
 
-## 🥇 Certificates
-- IT Essentials (Cisco)
-- CCNA: Introduction to Networks (Cisco)
-  
 ---
 
 💡 Learn more about me and my skills in my portfolio (portfolio is not always available for personal reasons):  
