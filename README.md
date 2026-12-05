@@ -30,7 +30,6 @@ I'm a motivated developer with a strong desire to learn and grow. I approach pro
 
 **Other:**
 - Git
-- Azure DevOps
 - Ansible
 - Docker
 
@@ -38,6 +37,7 @@ I'm a motivated developer with a strong desire to learn and grow. I approach pro
 - Full stack projects: React (frontend) + FastAPI (backend)
 - IoT projects
 - IT Automation & Integrations
+- CI/CD
 - Linux Server Management & Administration
 - Websites, currently working on [Dentworks Website](https://dentworks.fi)
 - Working in Windows, macOS and Linux environments
@@ -45,5 +45,5 @@ I'm a motivated developer with a strong desire to learn and grow. I approach pro
 
 ---
 
-💡 Learn more about me and my skills in my portfolio (portfolio is not always available for personal reasons):  
+💡 Learn more about me and my skills in my portfolio (portfolio is not currently available online):  
 [portfolio-mika-hurme.netlify.app](https://portfolio-mika-hurme.netlify.app/)
