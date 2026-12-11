@@ -35,7 +35,7 @@ I'm a motivated developer with a strong desire to learn and grow. I approach pro
 
 ## 💼 Experience Includes
 - Full stack projects: React (frontend) + FastAPI (backend)<br/>
-  Currently working on [Mallaskeisari](https://mallaskeisari.net)
+  Currently working on beer review app Mallaskeisari
 - IoT projects
 - IT Automation & Integrations
 - CI/CD
